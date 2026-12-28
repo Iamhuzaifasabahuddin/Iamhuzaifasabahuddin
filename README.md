@@ -1,224 +1,62 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Huzaifa+Sabah+Uddin;Backend+Engineer+%26+System+Architect;Real-time+Django+platforms%2C+shipped+to+production;%2415.6K%2Fyr+saved+%C2%B7+94%25+cost+cut" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="HEXZ. One custom Django system instead of five paid tools: about $1,400 a month became about $90.">
+</picture>
 
-  <p>
-    <a href="https://iamhuzaifasabahuddin.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-    <a href="mailto:huzaifasabah@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-    <a href="https://linkedin.com/in/huzaifa-sabah-uddin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="https://github.com/Iamhuzaifasabahuddin"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  </p>
+# Huzaifa Sabah Uddin
 
-  <sub><a href="#-live-in-production">Live projects</a> · <a href="#-impact">Impact</a> · <a href="#-how-i-build">How I build</a> · <a href="#-tech-stack">Stack</a> · <a href="#-lets-build-something">Contact</a></sub>
-</div>
+Python and Django backend developer in Karachi, working with teams worldwide. Also known as Hexz.
 
-<br />
+**[Website](https://hexz.up.railway.app/)** · **[Quillnest](https://usequillnest.com/)** · **[LinkedIn](https://www.linkedin.com/in/huzaifa-sabah-uddin)** · **[Email](mailto:huzaifasabah@gmail.com)**
 
-```python
->>> from huzaifa import Engineer
->>> me = Engineer()
->>> me.role
-'Backend Engineer & System Architect'
->>> me.live_in_production
-['TopsoftDigitals Connect', 'Quillnest', 'BlinkDigitally']
->>> me.impact()
-{'saas_savings': '$15.6K/yr', 'cost_reduction': '94%', 'revenue_protected': '$92.9K'}
->>> me.deadline_record
-'100%: zero missed'
->>> me.motto
-'Build systems, not just code. Automate workflows, not just tasks.'
-```
+I joined a company where everyone's work was in Slack, Asana or Basecamp, and nobody could pinpoint where a job was stuck. Fixing it was outside my job description. I built it anyway, and it saves that agency $15,600 a year. Then I built the client's side of the same problem as my own product.
 
----
+## Quillnest Projects
 
-## 🚀 Live in Production
+**One real-time system that took over from Basecamp, Asana, Trello, Slack bots and spreadsheets.** A digital agency runs its clients, teams and tasks on it, and no task counts as done until someone approves it.
 
-> Real software, real users, running today. Click through and see it.
+<a href="https://hexz.up.railway.app/projects/quillnest-projects/"><img src="assets/quillnest-projects.png" width="100%" alt="Quillnest Projects dashboard with two completion requests to review, open deliverables and workspaces. The names are samples."></a>
 
-<table>
-<tr>
-<td>
+- **Live updates:** WebSocket notifications through Django Channels and Redis, plus Slack DMs, web push and email from Celery workers.
+- **Fast all day:** Redis fragment caching under versioned keys, so a change shows at once. List views are audited for N+1 queries, and Locust and k6 cover load testing.
+- **Safe under two clicks at once:** deleting and archiving run in transactions with row locks.
+- **Permissions and proof:** role-based access, an approval history on each task, and more than 1,000 automated tests.
 
-### `01` &nbsp;⚡ TopsoftDigitals Connect
-**Real-time project management platform for an agency: workspaces → clients → teams → tasks.**
+[Read the case study](https://hexz.up.railway.app/projects/quillnest-projects/) · [See it live](https://blink.usequillnest.com/) · Built in-house for one agency, first shipped as TopsoftDigitals Connect
 
-<a href="https://production.topsoftdigitals.pk/"><img src="https://img.shields.io/badge/●_LIVE-production.topsoftdigitals.pk-2EA043?style=for-the-badge" /></a>
+## Quillnest
 
-Built to replace Basecamp, Asana, Trello and a pile of Slack bots with **one in-house engine**, cutting tooling spend from **$1,400/mo to $90/mo** (94%) and saving **$15.6K/year**.
+**My own SaaS: a client portal for studios and agencies that keeps every "yes" on record.** Each project has one page for its chat, files, proposals, signed terms, approvals and invoices. It is live from $23.99 a month, and clients join free.
 
-- **Real-time everywhere:** WebSocket notifications over Django Channels + Redis pub/sub, Web Push (VAPID) desktop alerts, and a 1:1 live chat with keyset pagination and reconnect handling
-- **Approval-orchestrated workflow:** tasks move pending → awaiting approval → completed; clients auto-archive when their work is done
-- **8-role RBAC** (admin, manager, PM, marketing, designer, developer, editor, publisher) scoped per workspace
-- **Slack hub:** signature-verified slash commands (`/tasks`, `/requests`), batched DM delivery for every notification type, a daily pending-task digest
-- **Support tickets with SLA clocks** per priority, breach highlighting and hourly escalation
-- **Email alert scanner:** IMAP + Celery flags chargeback/refund/complaint mail with a 438-keyword single-pass regex
-- **Sales & payments ledger**, `Ctrl+K` command palette, Asana import, installable PWA
-- **Built for speed:** versioned Redis fragment caching with singleflight, zero N+1 in audited views, Brotli-compressed HTML (~70–80% smaller), presigned S3 uploads up to 500 MB, ~780 tests plus Locust and k6 load scenarios
+<a href="https://hexz.up.railway.app/projects/quillnest/"><img src="assets/quillnest.png" width="100%" alt="A Quillnest project page with the client conversation, an approval request and deliverables, one of three approved. The project is a sample."></a>
 
-<img src="https://img.shields.io/badge/Django_6.1-092E20?style=flat-square&logo=django&logoColor=white" /> <img src="https://img.shields.io/badge/Channels-WebSockets-4B8BBE?style=flat-square" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Celery_·_gevent-37814A?style=flat-square&logo=celery&logoColor=white" /> <img src="https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white" /> <img src="https://img.shields.io/badge/Slack_API-4A154B?style=flat-square&logo=slack&logoColor=white" /> <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white" /> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
+- **Multi-tenant:** each company gets its own organization and each brand its own workspace. Clients see only the projects they were given.
+- **Approvals that hold up:** the files a client approved are stored as copies, so a later edit can't change what they agreed to. Signatures record the name, time, IP address and a hash of the content.
+- **Replies by email:** a client's answer joins the chat only if it comes from their own address and passes the mail server's sender checks.
+- **Invoice numbers without gaps:** issuing locks one row and takes the next number in the same transaction. Corrections are credit notes.
+- **Built to keep working:** chat falls back to HTTP when a network blocks WebSockets, billing webhooks are signed and safe to repeat, and there are more than 1,800 automated tests.
 
-</td>
-</tr>
-<tr>
-<td>
+[Read the case study](https://hexz.up.railway.app/projects/quillnest/) · [usequillnest.com](https://usequillnest.com/)
 
-### `02` &nbsp;🪶 Quillnest · Client Portal
-**One shared workspace for a publishing-services team and its clients.** Conversation, files, deliverables, approvals and signed agreements for every project, in one place.
+## Smaller builds
 
-<a href="https://usequillnest.com/"><img src="https://img.shields.io/badge/●_LIVE-usequillnest.com-2EA043?style=for-the-badge" /></a>
+- **[Publishing dashboard](https://github.com/Iamhuzaifasabahuddin/BlinkDigitally):** about 6,000 lines of Python that removed 12+ hours of manual reporting a week. It reads the team's Google Sheets, draws the charts, exports Excel and PDF reports, and sends review reminders to Slack. Streamlit, Pandas, Plotly. [Case study](https://hexz.up.railway.app/projects/publishing-dashboard/)
+- **[Cafe 1947](https://www.cafe-1947.com/):** a restaurant website with online booking that replaced phone and paper. Every confirmed table lands in a Notion ledger. Streamlit, Notion API. [Case study](https://hexz.up.railway.app/projects/cafe-1947/)
 
-Runs **several publishing brands from a single Django app**. Staff see every brand; each client sees only their own brand and their own projects. The guiding idea: *nothing waits unnoticed*.
+## What I work with
 
-- **Client approvals:** deliverables complete only when the client approves; answers are final and the files shown are stored as immutable copies. Unanswered requests get reminders at 3 and 7 days
-- **Built-in e-sign:** versioned terms, a signing audit trail (name, IP, timestamp, user agent, content hash) and a generated **PDF certificate**
-- **"Whose move is it?"** A *Today* view ranks projects by who needs to act; a daily *Digest* surfaces clients who've gone quiet
-- **Live chat & notifications** over WebSockets with an HTTP fallback; staff aliases so clients never see internal names
-- **File versioning & previews:** image/PDF thumbnails decoded at reduced scale to keep memory low; direct-to-S3 browser uploads
-- **No build step:** server-rendered templates + htmx, installable PWA, light/dark theme, `Ctrl+K` palette
-- **1,000+ tests** covering access rules, caching, approvals, agreements and live-update paths
-
-<img src="https://img.shields.io/badge/Django_6.1-092E20?style=flat-square&logo=django&logoColor=white" /> <img src="https://img.shields.io/badge/Channels_4.3-0C4B33?style=flat-square" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" /> <img src="https://img.shields.io/badge/htmx-3D72D7?style=flat-square&logo=htmx&logoColor=white" /> <img src="https://img.shields.io/badge/PyMuPDF_·_fpdf2-555555?style=flat-square" /> <img src="https://img.shields.io/badge/Resend-000000?style=flat-square" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### `03` &nbsp;📊 BlinkDigitally · Publishing Dashboard
-**Production analytics platform (~6,000 LOC) that saves an editorial team 12+ hours a week of manual reporting.**
-
-<a href="https://github.com/Iamhuzaifasabahuddin/BlinkDigitally"><img src="https://img.shields.io/badge/Repository-BlinkDigitally-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-- Real-time data from the Google Sheets API, aggregated across 7 sheets (USA, UK, Audio, Printing, Copyright, A+, Sales)
-- Interactive Plotly visualisations, duplicate-client detection, Excel/PDF report generation
-- Intelligent caching to keep a large multi-sheet dataset fast
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
----
-
-## 📈 Impact
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="220"><h2>$15.6K</h2><sub>saved per year in SaaS licensing</sub></td>
-      <td align="center" width="220"><h2>94%</h2><sub>tooling cost cut<br/>$1,400/mo → $90/mo</sub></td>
-      <td align="center" width="220"><h2>$92.9K</h2><sub>revenue protected<br/>across 44 disputes</sub></td>
-    </tr>
-    <tr>
-      <td align="center" width="220"><h2>5 → 1</h2><sub>tools replaced by a single engine</sub></td>
-      <td align="center" width="220"><h2>1,700+</h2><sub>automated tests across<br/>the two live platforms</sub></td>
-      <td align="center" width="220"><h2>100%</h2><sub>deadline record<br/>zero missed</sub></td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 🧭 How I Build
-
-```mermaid
-flowchart LR
-    U([Browser<br/>htmx · WebSocket · PWA]) --> A[ASGI<br/>Django + Channels]
-    A --> P[(PostgreSQL)]
-    A --> R[(Redis<br/>cache · sessions · pub/sub)]
-    R --> W[Celery workers<br/>gevent pool]
-    W --> N[Slack · Email · Web Push]
-    A --> S[(S3<br/>presigned uploads)]
-```
-
-| Principle | What it looks like in practice |
+| Area | Tools |
 |---|---|
-| **Real-time by default** | WebSockets for live updates, with HTTP fallbacks so nothing breaks when a socket drops |
-| **Heavy work goes async** | Emails, Slack DMs, scans and exports run in Celery, so requests stay fast |
-| **Cache with intent** | Versioned keys bumped on write, TTL jitter, singleflight against stampedes |
-| **Lean front end** | Server-rendered HTML + htmx, no SPA build pipeline to maintain |
-| **Secure by design** | Role-scoped access rules, rate limits on every POST, sanitised rich text, signed webhooks |
-| **Tested, then shipped** | Large isolated test suites, load tests, CI that blocks on missing migrations |
+| **Languages** | Python, Java, JavaScript |
+| **Frameworks** | Django, Django Channels, FastAPI, Flask, Spring Boot, Streamlit, htmx |
+| **Data** | PostgreSQL, PgBouncer, Redis, MySQL |
+| **Async and messaging** | Celery, WebSockets, Slack API, web push |
+| **Delivery** | Docker, GitHub Actions, Railway, AWS S3 |
 
----
+I studied software engineering at the University of Leicester, where my team came second in IBM SkillsBuild 2023 among more than 30 groups. I led it as scrum master and ran the backend.
 
-## 🛠 Tech Stack
+## Work with me
 
-<div align="center">
+I build custom internal tools, Django and REST API backends, and automations, and I fix slow Django apps. Projects start from $500, and I reply within 24 hours.
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-**Backend & Frameworks**<br/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Django_Channels-0C4B33?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/htmx-3366CC?style=for-the-badge&logo=htmx&logoColor=white" />
-
-**Data, Async & Messaging**<br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
-<img src="https://img.shields.io/badge/Slack_API-4A154B?style=for-the-badge&logo=slack&logoColor=white" />
-
-**DevOps & Cloud**<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
-<img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Iamhuzaifasabahuddin&theme=github_dark" width="95%" alt="Profile Details" />
-</div>
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Iamhuzaifasabahuddin&theme=github_dark" height="170em" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Iamhuzaifasabahuddin&theme=github_dark" height="170em" alt="Languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Iamhuzaifasabahuddin&theme=github_dark" height="170em" alt="Commits" />
-</div>
-
----
-
-## 🔭 Currently Exploring
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microservices-000000?style=flat-square&logo=protocols.io&logoColor=white" />
-</div>
-
-Event-driven architectures with Kafka and RabbitMQ · Kubernetes orchestration · microservice boundaries and scalable APIs · cloud-native deployment on AWS and GCP.
-
----
-
-## 🤝 Let's Build Something
-
-<div align="center">
-
-I take products from **idea to production**: architecture, backend, real-time features, automation and deployment.<br/>
-Open to freelance work, collaborations and technical discussions.
-
-<a href="https://iamhuzaifasabahuddin.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-<a href="mailto:huzaifasabah@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/huzaifa-sabah-uddin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=Iamhuzaifasabahuddin&style=flat-square&color=58A6FF" alt="Profile views" />
-<br/>
-<sub>Last updated: November 2026</sub>
-
-</div>
+**[Tell me what to replace](https://hexz.up.railway.app/contact/)** · [Services and prices](https://hexz.up.railway.app/services/)
